@@ -1,0 +1,14 @@
+# ──────────────────────────────────────────────
+# 제품 스펙 크롤러 의존 패키지
+# ──────────────────────────────────────────────
+# [설치 명령어]
+# pip install -r requirements.txt
+# playwright install chromium   ← Playwright 브라우저 설치 (동적 크롤러 전용)
+
+# 정적 크롤러 (scraper_static.py)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+
+# 동적 크롤러 (scraper_dynamic.py) - JavaScript 렌더링 필요 시
+playwright>=1.43.0
