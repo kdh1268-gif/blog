@@ -44,7 +44,10 @@ log = logging.getLogger(__name__)
 # ──────────────────────────────────────────────
 # ★ 여기에 크롤링할 URL을 입력하세요 ★
 # ──────────────────────────────────────────────
-TARGET_URL = "https://여기에-실제-상품-페이지-URL-입력.com/product/12345"
+TARGET_URL = (
+    "https://brand.naver.com/petromall/products/4597879742"
+    # ※ 네이버 브랜드스토어 전용 크롤러는 scraper_naver.py 를 사용하세요.
+)
 
 OUTPUT_FILE = f"product_data_dynamic_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
 
